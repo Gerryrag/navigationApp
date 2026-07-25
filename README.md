@@ -11,8 +11,7 @@ A sophisticated Android application demonstrating the power of **Jetpack Compose
 | **Global Navigation Drawer** | Seamless access via the hamburger menu icon or a intuitive swipe gesture from any screen. |
 | **Modern Dashboard** | A vibrant home screen featuring a gradient welcome card and a quick-action grid for rapid navigation. |
 | **Indigo & Violet Theme** | A custom-tailored visual identity utilizing a palette of Indigo and Violet accents set against a professional Slate background. |
-| **Multi-Screen Ecosystem** | Comprehensive navigation flow covering Home, Profile, Services, Settings, and detailed information views. |
-| **Universal Accessibility** | Demonstrates advanced gesture control: the Navigation Drawer remains accessible via swipe even on screens displaying a Back button. |
+| **Multi-Screen Ecosystem** | Comprehensive navigation flow covering Home, Profile, Services, and Settings. |
 
 ---
 
@@ -22,9 +21,9 @@ A sophisticated Android application demonstrating the power of **Jetpack Compose
 | :---: | :---: | :---: |
 | ![Dashboard](dashboard.png) | ![Navigation Drawer](navigation.png) | ![Profile View](profile.png) |
 
-| Services | Settings | Detail Info |
-| :---: | :---: | :---: |
-| ![Services](layanankami.png) | ![Settings](pengaturan.png) | ![Detail Info Placeholder](https://via.placeholder.com/200x400?text=Detail+Info) |
+| Services | Settings |
+| :---: | :---: |
+| ![Services](layanankami.png) | ![Settings](pengaturan.png) |
 
 ---
 
@@ -64,11 +63,9 @@ graph TD
     Drawer --> Profile[👤 Profile - Screen 1]
     Drawer --> Services[🛠 Services - Screen 2]
     Drawer --> Settings[⚙️ Settings - Screen 3]
-    Home -->|Quick Action| Detail[ℹ️ Detail Info]
     Profile -->|Back| Home
     Services -->|Back| Home
     Settings -->|Back| Home
-    Detail -->|Back/Swipe| Home
 ```
 
 ---
